@@ -3,7 +3,7 @@ import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 const externalContracts = {
   11155111: {
     YourToken: {
-      address: "0x1f06AB392aD2733F3c1Ece8cCC92fd2188F414CD",
+      address: "0xB6A196e62720D8fB8A73844c696B14Cfe0973731",
       abi: [
         {
           "inputs": [],
@@ -362,7 +362,7 @@ const externalContracts = {
       ]
     },
     Vendor: {
-      address: "0x56A19Af53EE3550b2C0D84c6076e5EA8A975CB83",
+      address: "0x35694E35398a891780a217588153D2A5a5829FEF",
       abi: [
         {
           "inputs": [
